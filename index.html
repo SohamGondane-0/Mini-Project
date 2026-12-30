@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive Netflix-inspired streaming homepage made with HTML and CSS.">
+  <title>NETFLIX — Watch Anywhere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#home" aria-label="Netflix home">NETFLIX</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#series">TV Shows</a>
+      <a href="#movies">Movies</a>
+      <a href="#popular">New &amp; Popular</a>
+      <a href="#my-list">My List</a>
+    </nav>
+    <div class="nav-right">
+      <a class="search-link" href="#browse" aria-label="Search">⌕</a>
+      <a class="kids-link" href="#kids">Kids</a>
+      <a class="bell" href="#notifications" aria-label="Notifications">♧</a>
+      <a class="profile" href="#profile" aria-label="Profile"><span></span><b>⌄</b></a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-label="Featured title">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="n-mark">N</span> SERIES · FEATURED TODAY</p>
+        <h1>THE<br><strong>LAST FRONTIER</strong></h1>
+        <div class="hero-meta"><span class="match">98% Match</span><span>2026</span><span class="age">16+</span><span>2 Seasons</span><span class="quality">4K UHD</span></div>
+        <p class="hero-description">At the edge of the known world, one discovery changes everything. A team of unlikely allies must face the truth before it disappears forever.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#popular"><span class="play">▶</span> Play</a>
+          <a class="btn btn-muted" href="#details"><span class="info">i</span> More Info</a>
+        </div>
+      </div>
+      <div class="age-tag">16+</div>
+      <a class="sound-toggle" href="#sound" aria-label="Sound settings">⌁</a>
+    </section>
+
+    <div class="content-wrap" id="browse">
+      <section class="shelf" id="popular">
+        <div class="section-heading"><h2>Trending Now</h2><a href="#popular">Explore all <span>›</span></a></div>
+        <div class="poster-row">
+          <a class="poster" href="#title-1"><img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" alt="Dune Part Two poster"><span class="poster-title">Dune: Part Two</span><small>2024 · Sci-Fi</small></a>
+          <a class="poster" href="#title-2"><img src="https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg" alt="Deadpool and Wolverine poster"><span class="poster-title">Deadpool &amp; Wolverine</span><small>2024 · Action</small></a>
+          <a class="poster" href="#title-3"><img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg" alt="Oppenheimer poster"><span class="poster-title">Oppenheimer</span><small>2023 · Drama</small></a>
+          <a class="poster" href="#title-4"><img src="https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg" alt="Inception poster"><span class="poster-title">Inception</span><small>2010 · Sci-Fi</small></a>
+          <a class="poster" href="#title-5"><img src="https://image.tmdb.org/t/p/w500/1XDDXPXGiI8id7MrUxK36ke7gkX.jpg" alt="Kung Fu Panda 4 poster"><span class="poster-title">Kung Fu Panda 4</span><small>2024 · Animation</small></a>
+          <a class="poster" href="#title-6"><img src="Batman.jpg" alt="The Batman poster"><span class="poster-title">The Batman</span><small>2022 · Crime</small></a>
+        </div>
+      </section>
+
+      <section class="shelf" id="series">
+        <div class="section-heading"><h2>Popular on Netflix</h2><a href="#series">Explore all <span>›</span></a></div>
+        <div class="poster-row">
+          <a class="poster" href="#series-1"><img src="strange.jpg" alt="Stranger Things poster"><span class="poster-title">Stranger Things</span><small>Series · Mystery</small></a>
+          <a class="poster" href="#series-2"><img src="witch.jpg" alt="The Witcher poster"><span class="poster-title">The Witcher</span><small>Series · Fantasy</small></a>
+          <a class="poster" href="#series-3"><img src="Wed.jpg" alt="Wednesday inspired mystery poster"><span class="poster-title">Wednesday</span><small>Series · Mystery</small></a>
+          <a class="poster" href="#series-4"><img src="greyy.jpg" alt="The Gray Man poster"><span class="poster-title">The Gray Man</span><small>2022 · Action</small></a>
+          <a class="poster" href="#series-5"><img src="enola.jpg" alt="Enola Holmes poster"><span class="poster-title">Enola Holmes</span><small>2022 · Adventure</small></a>
+          <a class="poster" href="#series-6"><img src="https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg" alt="The Lord of the Rings poster"><span class="poster-title">The Rings of Power</span><small>Series · Fantasy</small></a>
+        </div>
+      </section>
+
+      <section class="shelf top-ten" id="movies">
+        <div class="section-heading"><h2>Top 10 in India Today</h2><a href="#movies">See the list <span>›</span></a></div>
+        <div class="rank-row">
+          <a class="rank-card" href="#top-1"><b class="rank-number">1</b><img src="dune.jpg" alt="Dune Part Two"><span class="rank-label">#1 in Movies Today</span></a>
+          <a class="rank-card" href="#top-2"><b class="rank-number">2</b><img src="deadpool.jpg" alt="Deadpool and Wolverine"><span class="rank-label">#2 in Movies Today</span></a>
+          <a class="rank-card" href="#top-3"><b class="rank-number">3</b><img src="oppen.webp" alt="Oppenheimer"><span class="rank-label">#3 in Movies Today</span></a>
+          <a class="rank-card" href="#top-4"><b class="rank-number">4</b><img src="inception.webp" alt="Inception"><span class="rank-label">#4 in Movies Today</span></a>
+          <a class="rank-card" href="#top-5"><b class="rank-number">5</b><img src="pandaa.jpg" alt="Kung Fu Panda 4"><span class="rank-label">#5 in Movies Today</span></a>
+        </div>
+      </section>
+
+      <section class="shelf" id="my-list">
+        <div class="section-heading"><h2>Because You Watched Action Movies</h2><a href="#my-list">Explore all <span>›</span></a></div>
+        <div class="poster-row">
+          <a class="poster" href="#action-1"><img src="ch4.webp" alt="John Wick Chapter 4 poster"><span class="poster-title">John Wick: Chapter 4</span><small>2023 · Action</small></a>
+          <a class="poster" href="#action-2"><img src="spidyy.jpg" alt="Spider-Man Across the Spider-Verse poster"><span class="poster-title">Across the Spider-Verse</span><small>2023 · Animation</small></a>
+          <a class="poster" href="#action-3"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=500&q=80" alt="Featured action film artwork"><span class="poster-title">The Next Mission</span><small>2025 · Action</small></a>
+          <a class="poster" href="#action-4"><img src="god.jpg" alt="Godzilla x Kong poster"><span class="poster-title">Godzilla x Kong</span><small>2024 · Adventure</small></a>
+          <a class="poster" href="#action-5"><img src="imposs.webp" alt="Mission Impossible poster"><span class="poster-title">Mission: Impossible</span><small>2023 · Thriller</small></a>
+          <a class="poster" href="#action-6"><img src="https://image.tmdb.org/t/p/w500/2vFuG6bWGyQUzYS9d69E5l85nIz.jpg" alt="The Marvels poster"><span class="poster-title">The Marvels</span><small>2023 · Sci-Fi</small></a>
+        </div>
+      </section>
+
+      <section class="shelf" id="kids">
+        <div class="section-heading"><h2>Family Movie Night</h2><a href="#kids">Explore all <span>›</span></a></div>
+        <div class="poster-row">
+          <a class="poster" href="#family-1"><img src="pandaa.jpg" alt="Kung Fu Panda 4 poster"><span class="poster-title">Kung Fu Panda 4</span><small>2024 · Family</small></a>
+          <a class="poster" href="#family-2"><img src="supermario.jpg" alt="The Super Mario Bros Movie poster"><span class="poster-title">The Super Mario Bros.</span><small>2023 · Animation</small></a>
+          <a class="poster" href="#family-3"><img src="https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg" alt="Avengers Infinity War poster"><span class="poster-title">Avengers: Infinity War</span><small>2018 · Adventure</small></a>
+          <a class="poster" href="#family-4"><img src="elemental.jpg" alt="Elemental poster"><span class="poster-title">Elemental</span><small>2023 · Animation</small></a>
+          <a class="poster" href="#family-5"><img src="oppen.webp" alt="Oppenheimer poster"><span class="poster-title">Movie Night Pick</span><small>Featured</small></a>
+          <a class="poster" href="#family-6"><img src="inception.webp" alt="Inception poster"><span class="poster-title">A World of Stories</span><small>Popular</small></a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="socials"><a href="#facebook">f</a><a href="#instagram">◎</a><a href="#youtube">▶</a><a href="#x">𝕏</a></div>
+    <div class="footer-links"><a href="#audio">Audio Description</a><a href="#help">Help Centre</a><a href="#gift">Gift Cards</a><a href="#media">Media Centre</a><a href="#investor">Investor Relations</a><a href="#jobs">Jobs</a><a href="#terms">Terms of Use</a><a href="#privacy">Privacy</a><a href="#legal">Legal Notices</a><a href="#contact">Contact Us</a></div>
+    <button class="service-code" type="button">Service Code</button>
+    <p>© 1997–2026 Netflix-inspired demo. Built By Soham Gondane-Somnath Hanavte-Sonal Tathe</p>
+    <p class="disclaimer">IT1331-Soham Gondane<br>IT1332-Somnath Hanavte<br>IT1333-Sonal Tathe</p>
+  </footer>
+</body>
+</html>
